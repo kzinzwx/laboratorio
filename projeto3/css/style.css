@@ -83,10 +83,10 @@ header ul li > a:hover {
     width: 33.33%;
   }
 }
-.blog p {
+.blog p, .blog-post p{
   line-height: 22.5px;
 }
-.blog .capa {
+.blog .capa, .blog-post .capa {
   aspect-ratio: 3/2;
   border-bottom-right-radius: 30px;
   border-top-left-radius: 30px;

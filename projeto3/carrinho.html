@@ -21,15 +21,18 @@
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-       <header class="sticky-top bg-white shadow z-2 py-2 py-lg-0">
-      <div class="container d-lg-flex align-items-center justify-content-between">
+    <header class="sticky-top bg-white shadow z-2 py-2 py-lg-0">
+      <div
+        class="container d-lg-flex align-items-center justify-content-between"
+      >
         <div class="d-flex justify-content-between align-items-center">
           <h1 class="text-success">Empresa XPTO</h1>
           <div class="d-flex d-lg-none column-gap-4">
             <a href="./carrinho.html" class="position-relative d-inline-block">
               <i class="fa-solid fa-cart-shopping"></i>
               <span
-                class="bg-warning text-white px-1 rounded-1 position-absolute" style="top:-10px"
+                class="bg-warning text-white px-1 rounded-1 position-absolute"
+                style="top: -10px"
               >
                 0
               </span>
@@ -51,10 +54,16 @@
             <a href="./produtos.html" class="py-3 d-inline-block"> Produtos </a>
           </li>
           <li>
+            <a href="./blog.html" class="py-3 d-inline-block"> Blog </a>
+          </li>
+          <li>
             <a href="./contato.html" class="py-3 d-inline-block"> Contato </a>
           </li>
           <li class="d-none d-lg-inline-block">
-            <a href="./carrinho.html" class="py-3 d-inline-block position-relative">
+            <a
+              href="./carrinho.html"
+              class="py-3 d-inline-block position-relative"
+            >
               <i class="fa-solid fa-cart-shopping"></i>
               <span
                 class="bg-warning text-white px-1 rounded-1 position-absolute top-1"
@@ -74,42 +83,22 @@
     <section class="py-3">
       <div class="container">
         <table class="table table-bordered">
-          <tr>
-            <th>Produto</th>
-            <th>Quantidade</th>
-            <th>Preço</th>
-            <th>Total</th>
-            <th></th>
-          </tr>
-          <tr>
-            <td>Borrifador</td>
-            <td>
-              <button class="btn btn-light">
-                -
-              </button>
-              <button class="btn btn-light">
-                1
-              </button>
-              <button class="btn btn-light">
-                +
-              </button>
-            </td>
-            <td>
-              R$ 19,90
-            </td>
-            <td>
-              R$ 19,90 
-            </td>
-            <td>
-              <button class="btn btn-warning">
-                x
-              </button>
-            </td>
-          </tr>
+          <thead>
+            <tr>
+              <th class="text-start">Produto</th>
+              <th>Quantidade</th>
+              <th>Preço</th>
+              <th>Total</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="corpo-tabela">
+        
+          </tbody>
         </table>
       </div>
     </section>
-     <footer class="bg-dark text-white py-5 text-center text-lg-start">
+    <footer class="bg-dark text-white py-5 text-center text-lg-start">
       <div class="container d-lg-flex justify-content-between">
         <div class="mb-5 mb-lg-0">
           <h3 class="mb-1">Menu</h3>
@@ -132,7 +121,9 @@
           <h3 class="mb-1">Serviços</h3>
           <ul class="list-unstyled">
             <li><a href="./servicos/corte-e-manutencao.html">Serviço A</a></li>
-            <li><a href="./servicos/adubacao-e-fertilizacao.html">Serviço B</a></li>
+            <li>
+              <a href="./servicos/adubacao-e-fertilizacao.html">Serviço B</a>
+            </li>
             <li><a href="./servicos/controle-de-pragas.html">Serviço C</a></li>
           </ul>
         </div>
@@ -172,6 +163,6 @@
       </div>
     </footer>
     <script src="./js/script.js"></script>
-    <script src="./js/index.js"></script>
+    <script src="./js/carrinho.js"></script>
   </body>
 </html>

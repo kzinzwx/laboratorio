@@ -21,7 +21,7 @@ window
                 R$
                 <span class="text-success">${produto.preco.toFixed(2).replace('.',',')}</span>
               </span>
-              <a class="btn btn-success" href=""
+              <a class="btn btn-success" onclick="adicionaProdutoNoCarrinho(${produto.id}, '${produto.nome}', ${produto.preco}, '${produto.imagem}')"
                 ><i class="fa-solid fa-plus"></i
               ></a>
             </div>
@@ -46,7 +46,7 @@ window
             <p class="mt-1 lh-25 mb-2">
             ${servico.descricao};
             </p>
-            <a href="">
+            <a href="${servico.url}">
               <span>
                 <i class="fa-solid fa-plus"></i>
               </span>
@@ -70,10 +70,6 @@ window
           <h3 class="fs-3 fw-normal mb-1 mt-3">${post.titulo}</h3>
           <p class="mb-1">
           ${post.descricao}
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit
-            consequuntur doloribus porro pariatur? Facilis maxime nulla
-            excepturi doloremque illo unde illum molestiae deleniti consectetur
-            odit? Omnis voluptate deleniti voluptatibus distinctio.
           </p>
           <a href="${post.url}" class="text-warning"> Leia mais </a>
         </div>

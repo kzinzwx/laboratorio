@@ -4,20 +4,20 @@
     "titulo": "Título 1",
     "descricao": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi architecto magnam, quasi reiciendis tempora similique nisi doloribus nostrum ipsa vitae, inventore necessitatibus explicabo provident, ex tenetur eaque? Facere, perferendis temporibus.",
     "imagem": "noticia1.webp",
-    "url": ""
+    "url": "./blog-titulo-1.html"
   },
   {
     "id" :2,
     "titulo": "Título 2",
     "descricao": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi architecto magnam, quasi reiciendis tempora similique nisi doloribus nostrum ipsa vitae, inventore necessitatibus explicabo provident, ex tenetur eaque? Facere, perferendis temporibus.",
     "imagem": "noticia2.webp",
-    "url": ""
+    "url": "./blog-titulo-2.html"
   },
   {
     "id": 3,
     "titulo": "Título 3",
     "descricao": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi architecto magnam, quasi reiciendis tempora similique nisi doloribus nostrum ipsa vitae, inventore necessitatibus explicabo provident, ex tenetur eaque? Facere, perferendis temporibus.",
     "imagem" : "noticia3.webp",
-    "url": ""
+    "url": "./blog-titulo-3.html"
   }
 ]
