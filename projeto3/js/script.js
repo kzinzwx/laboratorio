@@ -15,3 +15,15 @@ function adicionaProdutoNoCarrinho(id, nome, preco, imagem) {
   carrinho = JSON.stringify(carrinho);
   localStorage.setItem("carrinho", carrinho);
 }
+function contadorDeProdutosDoCarrinho() {
+  let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+  let contador = 0;
+  carrinho.forEach((produto) => (contador += produto.quantidade));
+  return contador;
+}
+function atualizarContadorDeProdutoNoCarrinho() {
+  document.getElementById('carrinho-quantidade').textContent = contadorDeProdutosDoCarrinho();
+}
+document.addEventListener("DOMContentLoaded", function () {
+  atualizarContadorDeProdutoNoCarrinho();
+});

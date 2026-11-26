@@ -23,7 +23,7 @@ Carrinho vazio!
   }
 }
 function aumentaQuantidadeDoProdutoNoCarrinho(id) {
-  console.log(id);
+  
 }
 function diminuiQuantidadeDoProdutoNoCarrinho(id) {
   console.log(id);
