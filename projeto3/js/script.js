@@ -23,6 +23,7 @@ function contadorDeProdutosDoCarrinho() {
 }
 function atualizarContadorDeProdutoNoCarrinho() {
   document.getElementById('carrinho-quantidade').textContent = contadorDeProdutosDoCarrinho();
+  document.getElementById('carrinho-quantidade-m').textContent = contadorDeProdutosDoCarrinho();
 }
 document.addEventListener("DOMContentLoaded", function () {
   atualizarContadorDeProdutoNoCarrinho();

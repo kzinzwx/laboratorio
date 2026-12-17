@@ -22,11 +22,35 @@ Carrinho vazio!
     }
   }
 }
+function quantidadeDoProdutoNoCarrinho(id) {
+  let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+  let produto = carrinho.find((produto) => produto.id === id);
+  console.log(produto);
+  return produto.quantidade; 
+}
+function atualizaQuantidadeDoProdutoNaLinha(id) {
+  document.getElementById(`quantidade-produto-${id}`).textContent =
+    quantidadeDoProdutoNoCarrinho();
+}
 function aumentaQuantidadeDoProdutoNoCarrinho(id) {
-  
+  let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+  let produto = carrinho.find((produto) => produto.id === id);
+  if (produto) {
+    produto.quantidade += 1;
+    localStorage.setItem("carrinho", JSON.stringify(carrinho));
+    atualizarContadorDeProdutoNoCarrinho();
+    atualizaQuantidadeDoProdutoNaLinha(id);
+  }
 }
 function diminuiQuantidadeDoProdutoNoCarrinho(id) {
-  console.log(id);
+  let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+  let produto = carrinho.find((produto) => produto.id === id);
+  if (produto && produto.quantidade > 1) {
+    produto.quantidade -= 1;
+    localStorage.setItem("carrinho", JSON.stringify(carrinho));
+    atualizarContadorDeProdutoNoCarrinho();
+    atualizaQuantidadeDoProdutoNaLinha(id);
+  }
 }
 document.addEventListener("DOMContentLoaded", function () {
   let carrinho = JSON.parse(localStorage.getItem("carrinho"));
@@ -57,7 +81,7 @@ Carrinho vazio!
         <button class="btn btn-light" onclick="diminuiQuantidadeDoProdutoNoCarrinho(${produto.id})">
         <i class="fa-solid fa-minus"></i>
         </button>
-        <button class="btn btn-light">${produto.quantidade}</button>
+        <button class="btn btn-light" id="quantidade-produto-${produto.id}">${produto.quantidade}</button>
         <button class="btn btn-light" onclick="aumentaQuantidadeDoProdutoNoCarrinho(${produto.id})">
         <i class="fa-solid fa-plus"></i>
         </button>
