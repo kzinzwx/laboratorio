@@ -75,6 +75,9 @@ body {
 .text-center {
   text-align: center;
 }
+.text-end {
+  text-align: right;
+}
 @media (max-width: 991px) {
   .text-md-center {
     text-align: center;

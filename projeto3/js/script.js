@@ -14,6 +14,7 @@ function adicionaProdutoNoCarrinho(id, nome, preco, imagem) {
   }
   carrinho = JSON.stringify(carrinho);
   localStorage.setItem("carrinho", carrinho);
+  atualizarContadorDeProdutoNoCarrinho();
 }
 function contadorDeProdutosDoCarrinho() {
   let carrinho = JSON.parse(localStorage.getItem("carrinho"));
@@ -22,8 +23,10 @@ function contadorDeProdutosDoCarrinho() {
   return contador;
 }
 function atualizarContadorDeProdutoNoCarrinho() {
-  document.getElementById('carrinho-quantidade').textContent = contadorDeProdutosDoCarrinho();
-  document.getElementById('carrinho-quantidade-m').textContent = contadorDeProdutosDoCarrinho();
+  document.getElementById("carrinho-quantidade").textContent =
+    contadorDeProdutosDoCarrinho();
+  document.getElementById("carrinho-quantidade-m").textContent =
+    contadorDeProdutosDoCarrinho();
 }
 document.addEventListener("DOMContentLoaded", function () {
   atualizarContadorDeProdutoNoCarrinho();
